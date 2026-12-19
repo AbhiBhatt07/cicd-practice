@@ -14,4 +14,3 @@ def test_home():
 
 def test_health():
     assert app.test_client().get("/health").get_json()["status"] == "ok"
-
